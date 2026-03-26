@@ -33,6 +33,7 @@ void print(node*head){  //o/p 1 2 3 4 5
 }
 cout<<endl;
 }
+
 int evenmidpoint(node*head)// 1 2 3 4 5 6
 {
     node*slow=head;
@@ -43,6 +44,7 @@ int evenmidpoint(node*head)// 1 2 3 4 5 6
     }
     return slow->data;//4
 }
+
 int main()
 {
    node*head=NULL;
